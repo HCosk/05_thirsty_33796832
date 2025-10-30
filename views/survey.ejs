@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= shopName %> Survey</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <h1>Customer Survey</h1>
+    <form action="/survey" method="POST">
+      <label>First Name:</label><br>
+      <input type="text" name="firstName" required><br><br>
+
+      <label>Surname:</label><br>
+      <input type="text" name="surname" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" name="email" required><br><br>
+
+      <label>How old are you?</label><br>
+      <input type="number" name="age" required><br><br>
+
+      <label>Which drink category do you consume?</label><br>
+      <% productCategories.forEach(category => { %>
+        <label>
+          <input type="radio" name="drinkCategory" value="<%= category %>" required>
+          <%= category %>
+        </label><br>
+      <% }) %>
+      <br>
+
+      <label>
+        <input type="checkbox" name="isStudent" value="Yes">
+        Are you a student?
+      </label><br><br>
+
+      <button type="submit">Submit Survey</button>
+    </form>
+  </body>
+</html>

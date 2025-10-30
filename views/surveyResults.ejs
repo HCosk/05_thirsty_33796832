@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Survey Results - <%= shopName %></title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <h1>Thank you for completing the survey!</h1>
+    <h2>Your Responses</h2>
+    <ul>
+      <li><strong>First Name:</strong> <%= formData.firstName %></li>
+      <li><strong>Surname:</strong> <%= formData.surname %></li>
+      <li><strong>Email:</strong> <%= formData.email %></li>
+      <li><strong>Age:</strong> <%= formData.age %></li>
+      <li><strong>Drink Category:</strong> <%= formData.drinkCategory %></li>
+      <li><strong>Student:</strong> <%= formData.isStudent ? "Yes" : "No" %></li>
+    </ul>
+  </body>
+</html>
